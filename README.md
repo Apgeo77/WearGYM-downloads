@@ -1,3 +1,5 @@
+> **Test QR 0.1.24 non riuscito per la mini app:** Zepp richiede pacchetti preview. Non ripetere questi QR. Pacchetti corretti 0.1.25 in preparazione.
+
 # WearGYM — download per tester Amazfit
 
 Area pubblica dei pacchetti di prova WearGYM. Il codice sorgente resta nel repository privato.
