@@ -1,3 +1,5 @@
+> **Test QR 0.1.24 non riuscito per la mini app:** Zepp richiede pacchetti preview. Non ripetere questi QR. Pacchetti corretti 0.1.25 in preparazione.
+
 # WearGYM 0.1.24 — prova installazione da GitHub
 
 Pacchetti candidati di test. La build verificata è passata; il nuovo percorso QR esterno deve ancora essere confermato su Zepp reale.
