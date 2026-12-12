@@ -37,7 +37,7 @@ try{
   const bytes=archive.read(names[0]);if(hash(bytes)!==checks.get(names[0]))throw Error('Hash ZAB');const zab=zip(bytes),manifest=JSON.parse(zab.read('manifest.json'));
   const candidates=manifest.zpks.filter(p=>p.platforms.some(s=>s.deviceSource===source));if(candidates.length!==1)throw Error('Target ambiguo');const pkg=candidates[0];
   if(pkg.version.name!=='0.1.24'||pkg.version.code!==25)throw Error('Versione errata');const raw=zab.read(pkg.name);if(hash(raw,'md5')!==pkg.md5)throw Error('Hash ZPK');
-  const device=zip(zip(raw).read('device.zip')),app=JSON.parse(device.read('app.json'));if(app.app.appId!==id)throw Error('App ID errato');
+  const device=zip(zip(raw).read('device.zip')),app=JSON.parse(device.read('app.json'));if(app.packageInfo?.mode!=='preview')throw Error('Pacchetto non preview: attendere la consegna corretta 0.1.25');if(app.app.appId!==id)throw Error('App ID errato');
   const name='WearGYM-'+model+'-'+part+'-0.1.24.zip';fs.writeFileSync(path.join(folder,name),raw);files.push(name);
   if(!prepare){const png='QR-'+model+'-'+part+'-0.1.24.png',response=await fetch('https://raw.githubusercontent.com/'+repo+'/main/qr/'+png);if(!response.ok)throw Error('Download QR '+response.status);fs.writeFileSync(path.join(folder,png),Buffer.from(await response.arrayBuffer()));files.push(png)}
  }
