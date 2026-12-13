@@ -1,11 +1,12 @@
 # WearGYM — download per tester Amazfit
 
-La prova QR 0.1.24 non ha installato la mini app: il pacchetto era production.
+La **0.1.26** è preparata dalla build verificata Phone 8.02.73.
+I quattro QR diventano utilizzabili dopo il caricamento dei pacchetti tramite il programma del proprietario.
 
-La **0.1.25** usa pacchetti preview verificati. Release in bozza fino al caricamento del proprietario.
+[Pubblicare i quattro QR dal PC](PUBBLICA-0.1.26.md)
 
-[Guida e QR 0.1.25](INSTALLAZIONE-0.1.25.md) — scegliere il modello corretto.
+[Installazione per i tester: Balance e Active 3 Premium](INSTALLAZIONE-0.1.26.md)
 
-[Release di prova 0.1.25](https://github.com/Apgeo77/WearGYM-downloads/releases/tag/zepp-v0.1.25-test1): disponibile dopo il caricamento, installazione sul dispositivo ancora da confermare.
-
+I pacchetti sono preview: installare entro 48 ore dalla compilazione. L’hosting non ne prolunga la validità.
+Le pagine 0.1.24 e 0.1.25 sono storiche; non usare i loro QR per la 0.1.26.
 Non pubblicare qui codici di associazione o diagnostica personale. Il codice WearGYM rimane privato.
